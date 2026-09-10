@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIT | Space Missions</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="logo">SIT</div>
+
+    <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+        <a href="planet.html">Planets</a>
+        <a href="missions.html">Missions</a>
+        <a href="news.html">Space News</a>
+        <a href="sitai.html">SIT AI</a>
+
+    </nav>
+
+    <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+
+</header>
+
+
+<div id="sidebar" class="sidebar">
+
+    <span class="close-btn" onclick="toggleSidebar()">✖</span>
+
+    <a href="index.html">Home</a>
+    <a href="planet.html">Planets</a>
+    <a href="missions.html">Missions</a>
+    <a href="explore.html">Explore</a>
+    <a href="news.html">Space News</a>
+    <a href="sitai.html">SIT AI</a>
+
+</div>
+
+
+<!-- HERO -->
+
+<section class="hero page-hero">
+
+    <img
+        class="hero-api-image"
+        id="missionHeroImage"
+        data-nasa-query="space missions spacecraft"
+        src=""
+        alt="NASA spacecraft imagery"
+    >
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            HUMANITY BEYOND EARTH
+        </span>
+
+        <h1>
+            Space Missions
+        </h1>
+
+        <p>
+            Every mission extends the reach of human knowledge,
+            carrying instruments, experiments and questions
+            into environments we cannot study from Earth alone.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SCIENTIST THOUGHT -->
+
+<section class="thought-section">
+
+    <div class="thought-content">
+
+        <span class="section-label">
+            A PERSPECTIVE ON EXPLORATION
+        </span>
+
+        <p class="scientist-quote">
+            “The cosmos is within us. We are made of star-stuff.”
+        </p>
+
+        <h3>
+            Carl Sagan
+        </h3>
+
+        <p class="thought-text">
+            Space missions transform that connection into investigation.
+            They allow instruments built on Earth to travel across
+            millions and billions of kilometres, observe unfamiliar
+            environments and return measurements that cannot be obtained
+            any other way.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            MISSION SCIENCE
+        </span>
+
+        <h2>Why We Send Missions Into Space</h2>
+
+    </div>
+
+    <div class="intro-content">
+
+        <p>
+            A spacecraft is more than a vehicle. It is a scientific
+            instrument designed around a particular set of questions.
+            Some missions investigate planetary surfaces, others study
+            atmospheres, magnetic fields, distant galaxies or the
+            fundamental processes that shape the universe.
+        </p>
+
+        <p>
+            Missions also build capabilities. Navigation, communication,
+            autonomous operation and long-duration spacecraft systems
+            developed for exploration contribute to humanity's ability
+            to operate farther from Earth.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- LUNAR -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            LUNAR EXPLORATION
+        </span>
+
+        <h2>Returning to the Moon</h2>
+
+    </div>
+
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <img src="aretemis1.png" alt="Artemis">
+
+            <div class="card-content">
+
+                <h3>Artemis</h3>
+
+                <p>
+                    NASA's Artemis program is focused on advancing
+                    human and robotic exploration of the Moon.
+                </p>
+
+                <p>
+                    <b>Destination:</b> Moon
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="lunar-gateway.png" alt="Lunar Gateway">
+
+            <div class="card-content">
+
+                <h3>Lunar Gateway</h3>
+
+                <p>
+                    A planned lunar-orbit platform intended to support
+                    future exploration and scientific activity.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="gaganyaan.png" alt="Gaganyaan">
+
+            <div class="card-content">
+
+                <h3>Gaganyaan</h3>
+
+                <p>
+                    India's human spaceflight programme, developed
+                    by ISRO to demonstrate human spaceflight capability.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MARS -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            PLANETARY EXPLORATION
+        </span>
+
+        <h2>Mars Exploration</h2>
+
+    </div>
+
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <img src="mars-rover.png" alt="Mars rover">
+
+            <div class="card-content">
+
+                <h3>Mars Rovers</h3>
+
+                <p>
+                    Robotic rovers investigate Martian rocks, soil,
+                    climate and geological history directly from
+                    the surface.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="mars-sample.png" alt="Mars sample mission">
+
+            <div class="card-content">
+
+                <h3>Mars Sample Science</h3>
+
+                <p>
+                    Returning carefully selected Martian material
+                    for detailed laboratory analysis remains one of
+                    planetary science's most ambitious objectives.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DEEP SPACE -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            BEYOND THE PLANETS
+        </span>
+
+        <h2>Deep Space Missions</h2>
+
+    </div>
+
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <img src="webb.png" alt="James Webb Space Telescope">
+
+            <div class="card-content">
+
+                <h3>James Webb Space Telescope</h3>
+
+                <p>
+                    A space observatory designed to investigate
+                    distant astronomical objects, star formation,
+                    planetary systems and the early universe.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="juice.png" alt="JUICE mission">
+
+            <div class="card-content">
+
+                <h3>JUICE</h3>
+
+                <p>
+                    ESA's Jupiter Icy Moons Explorer is designed
+                    to study Jupiter and its major icy moons.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="starship.png" alt="Starship">
+
+            <div class="card-content">
+
+                <h3>Starship</h3>
+
+                <p>
+                    A large reusable spacecraft system being
+                    developed for missions beyond Earth orbit.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div class="footer-main">
+
+        <div>
+            <h2>SIT</h2>
+            <p>Space Intelligence & Exploration</p>
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="planet.html">Planets</a>
+            <a href="missions.html">Missions</a>
+            <a href="explore.html">Explore</a>
+            <a href="news.html">News</a>
+            <a href="sitai.html">SIT AI</a>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p>Questions or suggestions?</p>
+
+            <a href="mailto:sit.space.project@gmail.com">
+                Contact SIT
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 SIT — Exploring Space With Intelligence
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="index.js"></script>
+
+</body>
+</html>

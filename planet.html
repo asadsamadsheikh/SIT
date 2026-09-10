@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIT | Planets</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">SIT</div>
+
+    <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+        <a href="planet.html">Planets</a>
+        <a href="missions.html">Missions</a>
+        <a href="news.html">Space News</a>
+        <a href="sitai.html">SIT AI</a>
+
+    </nav>
+
+    <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+
+</header>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<div id="sidebar" class="sidebar">
+
+    <span class="close-btn" onclick="toggleSidebar()">✖</span>
+
+    <a href="index.html">Home</a>
+    <a href="planet.html">Planets</a>
+    <a href="missions.html">Missions</a>
+    <a href="explore.html">Explore</a>
+    <a href="news.html">Space News</a>
+    <a href="sitai.html">SIT AI</a>
+
+</div>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero page-hero">
+
+    <!-- NASA IMAGE WILL LOAD HERE -->
+
+    <img
+        class="hero-api-image"
+        id="planetHeroImage"
+        data-nasa-query="planets solar system"
+        src=""
+        alt="NASA planetary imagery"
+    >
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            OUR COSMIC NEIGHBORHOOD
+        </span>
+
+        <h1>
+            The Solar System
+        </h1>
+
+        <p>
+            Eight planets, hundreds of moons and countless smaller
+            bodies form the planetary system surrounding our Sun.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INTRODUCTION ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            PLANETARY EXPLORATION
+        </span>
+
+        <h2>Worlds Around Our Sun</h2>
+
+    </div>
+
+    <div class="intro-content">
+
+        <p>
+            The planets of the Solar System are remarkably different.
+            Mercury is a small rocky world exposed to intense solar
+            radiation, while Jupiter is a massive atmosphere-dominated
+            giant. Earth possesses conditions known to support life,
+            whereas Mars preserves evidence of a very different
+            geological history.
+        </p>
+
+        <p>
+            Studying these differences allows scientists to understand
+            how planets form, evolve and interact with their
+            environments. Each world provides another perspective
+            on the processes that shaped our planetary system.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SCIENTIST THOUGHT ================= -->
+
+<section class="thought-section">
+
+    <div class="thought-content">
+
+        <span class="thought-label">
+            A PERSPECTIVE ON PLANETARY SCIENCE
+        </span>
+
+        <div class="quote-mark">“</div>
+
+        <p class="scientist-quote">
+            The important thing is to never stop questioning.
+        </p>
+
+        <h3>
+            Albert Einstein
+        </h3>
+
+        <div class="thought-line"></div>
+
+        <p class="thought-text">
+            Planetary science begins with curiosity. Every world
+            presents a different environment, and comparing those
+            differences helps us understand how planets are formed,
+            transformed and shaped over time.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INNER PLANETS ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            TERRESTRIAL WORLDS
+        </span>
+
+        <h2>Inner Planets</h2>
+
+    </div>
+
+
+    <div class="cards">
+
+
+        <!-- MERCURY -->
+
+        <div class="card">
+
+            <img src="mercury.png" alt="Mercury">
+
+            <div class="card-content">
+
+                <h3>Mercury</h3>
+
+                <p>
+                    The smallest planet and the closest world
+                    to the Sun.
+                </p>
+
+                <p>
+                    <b>Type:</b> Rocky Planet
+                </p>
+
+                <p>
+                    <b>Distinctive feature:</b>
+                    Large temperature variations between
+                    its day and night sides.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- VENUS -->
+
+        <div class="card">
+
+            <img src="venus.png" alt="Venus">
+
+            <div class="card-content">
+
+                <h3>Venus</h3>
+
+                <p>
+                    A rocky planet enclosed by a dense
+                    carbon-dioxide-rich atmosphere.
+                </p>
+
+                <p>
+                    <b>Type:</b> Rocky Planet
+                </p>
+
+                <p>
+                    <b>Distinctive feature:</b>
+                    Extremely hot surface conditions.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- EARTH -->
+
+        <div class="card">
+
+            <img src="earth.png" alt="Earth">
+
+            <div class="card-content">
+
+                <h3>Earth</h3>
+
+                <p>
+                    The only planet currently known to
+                    support life.
+                </p>
+
+                <p>
+                    <b>Type:</b> Rocky Planet
+                </p>
+
+                <p>
+                    <b>Distinctive feature:</b>
+                    Abundant surface liquid water.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- MARS -->
+
+        <div class="card">
+
+            <img src="mars1.png" alt="Mars">
+
+            <div class="card-content">
+
+                <h3>Mars</h3>
+
+                <p>
+                    A cold rocky world with a long history
+                    of geological activity.
+                </p>
+
+                <p>
+                    <b>Type:</b> Rocky Planet
+                </p>
+
+                <p>
+                    <b>Distinctive feature:</b>
+                    Evidence of ancient water activity.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= OUTER PLANETS ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            GIANT WORLDS
+        </span>
+
+        <h2>Outer Planets</h2>
+
+    </div>
+
+
+    <div class="cards">
+
+
+        <!-- JUPITER -->
+
+        <div class="card">
+
+            <img src="jupiter.png" alt="Jupiter">
+
+            <div class="card-content">
+
+                <h3>Jupiter</h3>
+
+                <p>
+                    The largest planet in the Solar System,
+                    dominated by a deep atmosphere.
+                </p>
+
+                <p>
+                    <b>Type:</b> Gas Giant
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- SATURN -->
+
+        <div class="card">
+
+            <img src="saturn.png" alt="Saturn">
+
+            <div class="card-content">
+
+                <h3>Saturn</h3>
+
+                <p>
+                    A gas giant surrounded by an extensive
+                    and complex ring system.
+                </p>
+
+                <p>
+                    <b>Type:</b> Gas Giant
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- URANUS -->
+
+        <div class="card">
+
+            <img src="uranus.png" alt="Uranus">
+
+            <div class="card-content">
+
+                <h3>Uranus</h3>
+
+                <p>
+                    An ice giant with an unusually large
+                    axial tilt.
+                </p>
+
+                <p>
+                    <b>Type:</b> Ice Giant
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- NEPTUNE -->
+
+        <div class="card">
+
+            <img src="neptune.png" alt="Neptune">
+
+            <div class="card-content">
+
+                <h3>Neptune</h3>
+
+                <p>
+                    A distant ice giant known for its
+                    dynamic atmosphere.
+                </p>
+
+                <p>
+                    <b>Type:</b> Ice Giant
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MOONS ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            NATURAL SATELLITES
+        </span>
+
+        <h2>Notable Moons</h2>
+
+    </div>
+
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <img src="moon.png" alt="Moon">
+
+            <div class="card-content">
+
+                <h3>Earth's Moon</h3>
+
+                <p>
+                    Earth's natural satellite and the first
+                    extraterrestrial body visited by humans.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="europa.png" alt="Europa">
+
+            <div class="card-content">
+
+                <h3>Europa</h3>
+
+                <p>
+                    Jupiter's icy moon and an important target
+                    for planetary exploration.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="titan.png" alt="Titan">
+
+            <div class="card-content">
+
+                <h3>Titan</h3>
+
+                <p>
+                    Saturn's largest moon, with a thick atmosphere
+                    and a surface shaped by hydrocarbons.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="ganymede.png" alt="Ganymede">
+
+            <div class="card-content">
+
+                <h3>Ganymede</h3>
+
+                <p>
+                    The largest moon in the Solar System and
+                    a world with its own magnetic field.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-main">
+
+        <div>
+
+            <h2>SIT</h2>
+
+            <p>
+                Space Intelligence & Exploration
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="planet.html">Planets</a>
+            <a href="missions.html">Missions</a>
+            <a href="explore.html">Explore</a>
+            <a href="news.html">News</a>
+            <a href="sitai.html">SIT AI</a>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p>
+                Questions or suggestions?
+            </p>
+
+            <a href="mailto:sit.space.project@gmail.com">
+                Contact SIT
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 SIT — Exploring Space With Intelligence
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="index.js"></script>
+
+</body>
+
+</html>

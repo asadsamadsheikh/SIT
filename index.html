@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIT | Space Intelligence & Exploration</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">SIT</div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="planet.html">Planets</a>
+        <a href="missions.html">Missions</a>
+        <a href="news.html">Space News</a>
+        <a href="sitai.html">SIT AI</a>
+    </nav>
+
+    <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+
+</header>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<div id="sidebar" class="sidebar">
+
+    <span class="close-btn" onclick="toggleSidebar()">✖</span>
+
+    <a href="index.html">Home</a>
+    <a href="planet.html">Planets</a>
+    <a href="missions.html">Missions</a>
+    <a href="explore.html">Explore</a>
+    <a href="news.html">Space News</a>
+    <a href="sitai.html">SIT AI</a>
+
+</div>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero home-hero">
+
+    <!-- NASA API IMAGE WILL BE INSERTED HERE -->
+    <img
+        class="hero-api-image"
+        id="homeHeroImage"
+        data-nasa-query="space universe"
+        src=""
+        alt="NASA space imagery"
+    >
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            SPACE • SCIENCE • EXPLORATION
+        </span>
+
+        <h1>
+            Explore Beyond
+            <span>Earth</span>
+        </h1>
+
+        <p>
+            A digital space exploration platform that brings together
+            planetary science, missions, discoveries and intelligent
+            space information in one place.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="explore.html">
+                <button class="glow-btn">
+                    Begin Exploration
+                </button>
+            </a>
+
+            <a href="sitai.html">
+                <button class="outline-btn">
+                    Ask SIT AI
+                </button>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= THOUGHT ================= -->
+
+<section class="thought-section">
+
+    <div class="thought-content">
+
+        <span class="section-label">
+            A PERSPECTIVE ON EXPLORATION
+        </span>
+
+        <div class="quote-mark"></div>
+
+        <p class="scientist-quote">
+            The universe is a vast field of questions, and every discovery begins with the courage to look beyond what is already known.
+        </p>
+
+        <h3>
+            SIT
+        </h3>
+
+        <div class="thought-line"></div>
+
+        <p class="thought-text">
+            Space exploration connects curiosity with observation and evidence. SIT brings those ideas together so that every planet, mission and discovery becomes part of a larger story about our place in the cosmos.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INTRODUCTION ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            ABOUT SIT
+        </span>
+
+        <h2>Understanding Our Place in Space</h2>
+
+    </div>
+
+    <div class="intro-content">
+
+        <p>
+            SIT is designed as a gateway to the science and exploration
+            of space. The platform brings together information about
+            planets, moons, asteroids, spacecraft, missions and the
+            discoveries that continue to reshape our understanding
+            of the universe.
+        </p>
+
+        <p>
+            Rather than treating space as a collection of distant
+            objects, SIT presents it as an interconnected story of
+            observation, exploration and scientific discovery. From
+            the planets of our Solar System to the distant regions
+            studied by modern telescopes, every subject becomes part
+            of a larger picture.
+        </p>
+
+        <p>
+            The platform is intended to grow into an intelligent
+            information system, combining reliable space data,
+            visual exploration and SIT AI to make complex astronomical
+            subjects easier to investigate without reducing their
+            scientific depth.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SPACE AT A GLANCE ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            THE COSMOS
+        </span>
+
+        <h2>Space at a Glance</h2>
+
+    </div>
+
+    <div class="info-grid">
+
+        <div class="info-box">
+            <h3>8</h3>
+            <p>Planets in our Solar System</p>
+        </div>
+
+        <div class="info-box">
+            <h3>200+</h3>
+            <p>Known planetary moons</p>
+        </div>
+
+        <div class="info-box">
+            <h3>∞</h3>
+            <p>Worlds and objects to investigate</p>
+        </div>
+
+        <div class="info-box">
+            <h3>13.8B</h3>
+            <p>Approximate age of the universe</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= EXPLORE ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            DISCOVER SIT
+        </span>
+
+        <h2>Where Would You Like to Begin?</h2>
+
+    </div>
+
+    <div class="cards">
+
+
+        <a href="planet.html" class="card-link">
+
+            <div class="card">
+
+                <img src="earth.png" alt="Earth">
+
+                <div class="card-content">
+
+                    <h3>Planets</h3>
+
+                    <p>
+                        Explore the worlds orbiting our Sun,
+                        from the rocky inner planets to the
+                        distant ice giants.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </a>
+
+
+        <a href="missions.html" class="card-link">
+
+            <div class="card">
+
+                <img src="aretemis1.png" alt="Space mission">
+
+                <div class="card-content">
+
+                    <h3>Missions</h3>
+
+                    <p>
+                        Follow humanity's efforts to reach,
+                        observe and understand other worlds.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </a>
+
+
+        <a href="explore.html" class="card-link">
+
+            <div class="card">
+
+                <img src="jupiter.png" alt="Jupiter">
+
+                <div class="card-content">
+
+                    <h3>The Unknown</h3>
+
+                    <p>
+                        Examine the boundaries of current
+                        knowledge and the questions that
+                        remain unanswered.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CLOSING ================= -->
+
+<section class="quote-section">
+
+    <div class="quote-mark"></div>
+
+    <p style="font-size: 20px; line-height: 1.6; max-width: 800px; margin: 0 auto;">
+        “Space exploration begins with curiosity, but advances
+        through observation, evidence and the willingness to
+        ask better questions.
+        — SIT
+    </p>
+
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-main">
+
+        <div>
+            <h2>SIT</h2>
+
+            <p>
+                Space Intelligence & Technology is here to help you explore the universe, understand our place in it, and discover the wonders of space.
+            </p>
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p>
+                Have an idea, question or suggestion?
+            </p>
+
+            <a href="mailto:sit.space.project@gmail.com">
+                Contact SIT
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 SIT — Exploring Space With Intelligence
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="index.js"></script>
+
+</body>
+</html>
