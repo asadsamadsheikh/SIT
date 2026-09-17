@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>SIT AI | Login & Register</title>
+
+
+    <link
+        rel="stylesheet"
+        href="index.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="sitai-auth.css"
+    >
+
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <script>
+
+        /*
+         * If already logged in,
+         * skip the authentication page.
+         */
+
+        if (
+            localStorage.getItem("sitaiLoggedIn")
+            === "true"
+        ) {
+
+            window.location.replace(
+                "sitai.html"
+            );
+
+        }
+
+    </script>
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            SIT
+        </div>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="planet.html">
+                Planets
+            </a>
+
+            <a href="missions.html">
+                Missions
+            </a>
+
+            <a href="news.html">
+                Space News
+            </a>
+
+            <a href="sitai.html">
+                SIT AI
+            </a>
+
+        </nav>
+
+
+        <button
+            class="menu-btn"
+            onclick="toggleSidebar()"
+        >
+            ☰
+        </button>
+
+    </header>
+
+
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <div
+        id="sidebar"
+        class="sidebar"
+    >
+
+        <span
+            class="close-btn"
+            onclick="toggleSidebar()"
+        >
+            ✖
+        </span>
+
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="planet.html">
+            Planets
+        </a>
+
+        <a href="missions.html">
+            Missions
+        </a>
+
+        <a href="explore.html">
+            Explore
+        </a>
+
+        <a href="news.html">
+            Space News
+        </a>
+
+        <a href="sitai.html">
+            SIT AI
+        </a>
+
+    </div>
+
+
+
+    <!-- ================= AUTH ================= -->
+
+    <main class="auth-page">
+
+        <div class="auth-card">
+
+
+            <!-- HEADER -->
+
+            <div class="auth-header">
+
+                <div class="auth-orbit">
+
+                    <span>
+                        SIT
+                    </span>
+
+                </div>
+
+
+                <span class="auth-label">
+                    SECURE AI ACCESS
+                </span>
+
+
+                <h1>
+                    Enter the SIT AI Universe
+                </h1>
+
+
+                <p>
+
+                    Create an account or sign in
+                    to access your SIT Space
+                    Intelligence Assistant.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- TABS -->
+
+            <div class="auth-tabs">
+
+                <button
+                    type="button"
+                    id="loginTab"
+                    class="auth-tab active"
+                    onclick="showLogin()"
+                >
+                    Login
+                </button>
+
+
+                <button
+                    type="button"
+                    id="registerTab"
+                    class="auth-tab"
+                    onclick="showRegister()"
+                >
+                    Register
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= LOGIN ================= -->
+
+            <form
+                id="loginForm"
+                class="auth-form"
+            >
+
+                <div class="input-group">
+
+                    <label for="loginEmail">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <label for="loginPassword">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                </div>
+
+
+
+                <button
+                    type="submit"
+                    class="auth-btn"
+                >
+                    Enter SIT AI
+                </button>
+
+
+                <p
+                    id="loginMessage"
+                    class="auth-message"
+                ></p>
+
+            </form>
+
+
+
+            <!-- ================= REGISTER ================= -->
+
+            <form
+                id="registerForm"
+                class="auth-form hidden"
+            >
+
+                <div class="input-group">
+
+                    <label for="registerName">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="registerName"
+                        placeholder="Enter your name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <label for="registerEmail">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="registerEmail"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <label for="registerPassword">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="registerPassword"
+                        placeholder="Create a password"
+                        autocomplete="new-password"
+                        minlength="6"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <label for="registerConfirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="registerConfirmPassword"
+                        placeholder="Confirm your password"
+                        autocomplete="new-password"
+                        minlength="6"
+                        required
+                    >
+
+                </div>
+
+
+
+                <button
+                    type="submit"
+                    class="auth-btn"
+                >
+                    Create SIT AI Account
+                </button>
+
+
+                <p
+                    id="registerMessage"
+                    class="auth-message"
+                ></p>
+
+            </form>
+
+
+
+            <!-- NOTE -->
+
+            <div class="auth-note">
+
+                <span>
+                    🚀
+                </span>
+
+                <p>
+
+                    Only SIT AI requires an account.
+                    Home, Planets, Missions, Explore
+                    and Space News remain open to everyone.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>
+            SIT
+        </h2>
+
+        <p>
+            Exploring Space With Intelligence
+        </p>
+
+        <p>
+            © 2026 Made by Asad 🚀
+        </p>
+
+    </footer>
+
+
+
+    <script src="index.js"></script>
+
+    <script src="sitai-auth.js"></script>
+
+
+</body>
+
+</html>
