@@ -19,7 +19,7 @@ body::before {
     inset:0;
     z-index:-10;
     pointer-events:none;
-    background:linear-gradient( rgba(0,0,0,0.38),rgba(18,0,0,0.48) ),url("slashes.png");
+    background:linear-gradient( rgba(0,0,0,0.38),rgba(18,0,0,0.48) ),url("../assets/background/slashes.png");
     background-size:cover;
     background-position:center;
     background-attachment:fixed;
@@ -925,7 +925,7 @@ footer {
     }
 }
 body::before {
-    background:linear-gradient( rgba(0,0,0,0.38),rgba(18,0,0,0.48) ),url("slashes.png")
+    background:linear-gradient( rgba(0,0,0,0.38),rgba(18,0,0,0.48) ),url("../assets/background/slashes.png")
 }
 .navbar {
     background:rgba(0,0,0,0.32);
@@ -949,7 +949,7 @@ footer {
     background:linear-gradient(180deg,rgba(3,3,3,0.82),rgba(0,0,0,0.94))
 }
 body::before {
-    background:linear-gradient(rgba(0,0,0,.38),rgba(18,0,0,.48)),url("slashes.png");
+    background:linear-gradient(rgba(0,0,0,.38),rgba(18,0,0,.48)),url("../assets/background/slashes.png");
     background-size:cover;
     background-position:center;
     background-attachment:fixed;
